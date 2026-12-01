@@ -1,6 +1,6 @@
 # 🚌 Bari Bus Radar
 
-[![mcptry](https://mcptry.com/badge/it.fedeleamoruso/bari-bus-radar)](https://mcptry.com/servers/it.fedeleamoruso/bari-bus-radar)
+[![mcptry](https://mcptry.com/badge/it.fedeleamoruso/bari-bus-radar)](https://mcptry.com/servers/it.fedeleamoruso/bari-bus-radar) [![Bari Bus Radar (AMTAB) MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/it.fedeleamoruso/bari-bus-radar/badges/score.svg)](https://glama.ai/mcp/connectors/it.fedeleamoruso/bari-bus-radar)
 
 Bari Bus Radar dice in tempo reale quali autobus urbani AMTAB stanno per passare da una fermata di Bari. Si usa in due modi: come **bot Telegram** on-demand ([`@BariBusRadarBot`](https://t.me/BariBusRadarBot)) e come **server MCP** pubblico per gli assistenti AI.
 
