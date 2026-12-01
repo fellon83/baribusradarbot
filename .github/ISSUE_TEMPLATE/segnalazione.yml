@@ -1,0 +1,39 @@
+name: Segnalazione
+description: Segnala un orario sbagliato, una fermata che non si trova o una risposta poco chiara
+title: "[Segnalazione] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie per l'aiuto. Le segnalazioni sono pubbliche: non scrivere dati personali.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Cosa è successo
+      description: Cosa hai chiesto, cosa ha risposto Bari Bus Radar e cosa ti aspettavi?
+    validations:
+      required: true
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Dove l'hai usato
+      options:
+        - Bot Telegram (@BariBusRadarBot)
+        - Server MCP (assistente AI)
+    validations:
+      required: true
+  - type: input
+    id: stop_or_route
+    attributes:
+      label: Fermata / Linea interessata (se la conosci)
+      placeholder: "es. 05508101 · Linea 02"
+  - type: input
+    id: when
+    attributes:
+      label: Giorno e ora
+      placeholder: "es. 1 dicembre, verso le 18:20"
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot o foto (facoltativo)
+      description: Trascina qui l'immagine. Controlla che non mostri dati personali.
