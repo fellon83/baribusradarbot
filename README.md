@@ -21,17 +21,17 @@ Comandi disponibili: `/favorites`, `/line`, `/name`, `/language`, `/support`, `/
 
 Bari Bus Radar è disponibile anche come **MCP Server remoto pubblico** (**Streamable HTTP stateless**, sola lettura, senza login né cookie e privo di PII):
 
-- **Endpoint MCP pubblico:** `https://mcp-bbr.fedeleamoruso.it/mcp`
-- **Health check & Privacy:** `https://mcp-bbr.fedeleamoruso.it/health` · `https://mcp-bbr.fedeleamoruso.it/privacy`
+- **Endpoint MCP pubblico:** `https://mcp.baribusradar.it/mcp`
+- **Health check, Privacy & Termini:** `https://mcp.baribusradar.it/health` · `https://mcp.baribusradar.it/privacy` · `https://mcp.baribusradar.it/terms`
 - **11 tool `readOnlyHint: true`:** `search_stops`, `find_nearby_stops`, `get_stop_arrivals`, `get_next_buses`, `get_line_status`, `get_service_notices`, `list_lines`, `get_stop_details`, `find_direct_lines`, `get_stop_timetable`, `get_line_timetable` (gli ultimi cinque usano solo l'orario GTFS statico: catalogo linee, scheda fermata, linee dirette tra due fermate senza cambi, orario programmato di una fermata e orario programmato di un'intera linea per un giorno scelto)
 - **4 resource `amtab://*`:** `amtab://routes`, `amtab://poi`, `amtab://notices/active`, `amtab://service-status`
 
 ### Configurazione rapida per i principali client
 
-- **Claude (`claude.ai` / Desktop / Mobile):** *Settings → Connectors → Add custom connector* → incolla URL `https://mcp-bbr.fedeleamoruso.it/mcp` (nessuna autenticazione richiesta).
+- **Claude (`claude.ai` / Desktop / Mobile):** *Settings → Connectors → Add custom connector* → incolla URL `https://mcp.baribusradar.it/mcp` (nessuna autenticazione richiesta).
 - **Claude Code CLI:**
   ```powershell
-  claude mcp add --transport http --scope user bari-bus-radar https://mcp-bbr.fedeleamoruso.it/mcp
+  claude mcp add --transport http --scope user bari-bus-radar https://mcp.baribusradar.it/mcp
   ```
 - **VS Code (GitHub Copilot) / Cursor (`mcp.json`):**
   ```json
@@ -39,7 +39,7 @@ Bari Bus Radar è disponibile anche come **MCP Server remoto pubblico** (**Strea
     "servers": {
       "bari-bus-radar": {
         "type": "http",
-        "url": "https://mcp-bbr.fedeleamoruso.it/mcp"
+        "url": "https://mcp.baribusradar.it/mcp"
       }
     }
   }
@@ -49,7 +49,7 @@ Bari Bus Radar è disponibile anche come **MCP Server remoto pubblico** (**Strea
   {
     "mcpServers": {
       "bari-bus-radar": {
-        "url": "https://mcp-bbr.fedeleamoruso.it/mcp"
+        "url": "https://mcp.baribusradar.it/mcp"
       }
     }
   }
@@ -59,7 +59,7 @@ Bari Bus Radar è disponibile anche come **MCP Server remoto pubblico** (**Strea
   {
     "mcpServers": {
       "bari-bus-radar": {
-        "httpUrl": "https://mcp-bbr.fedeleamoruso.it/mcp"
+        "httpUrl": "https://mcp.baribusradar.it/mcp"
       }
     }
   }

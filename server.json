@@ -3,10 +3,10 @@
   "name": "it.fedeleamoruso/bari-bus-radar",
   "title": "Bari Bus Radar",
   "description": "Unofficial AMTAB bus arrivals in Bari: live GPS or timetable, stops, lines and service alerts.",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "icons": [
     {
-      "src": "https://mcp-bbr.fedeleamoruso.it/icon.svg",
+      "src": "https://mcp.baribusradar.it/icon.svg",
       "mimeType": "image/svg+xml",
       "sizes": ["any"]
     }
@@ -19,7 +19,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp-bbr.fedeleamoruso.it/mcp"
+      "url": "https://mcp.baribusradar.it/mcp"
     }
   ]
 }
